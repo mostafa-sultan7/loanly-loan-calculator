@@ -1,0 +1,5 @@
+[
+  { "icon": "calculator", "title": "Understand any loan", "body": "Car, home, personal or business. Enter the amount, rate and term to see the installment, total interest and true total cost." },
+  { "icon": "list", "title": "Every payment, explained", "body": "A full amortization schedule shows how each payment splits between principal and interest, and how extra payments shorten the loan." },
+  { "icon": "git-compare", "title": "Compare scenarios side by side", "body": "Save calculations and compare rates, terms or flat vs reducing-balance interest. These are estimates, not bank offers." }
+]
